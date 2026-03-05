@@ -1,0 +1,13 @@
+form {
+  margin: auto;
+  width: 200px;
+  height: auto;
+  border: 2px solid black;
+  padding: 20px;
+  text-align: center;
+}
+input,
+button {
+  display: flex;
+  margin: 10px;
+}
